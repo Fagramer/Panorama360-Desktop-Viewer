@@ -1,0 +1,18 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Never commit binaries, source code packages, or temporary caches in Showcase Repo
+*.exe
+*.dll
+*.pdb
+*.zip
+*.rar
+*.7z
+*.log
+.cache/
+__pycache__/
+build/
+dist/
